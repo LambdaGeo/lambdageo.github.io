@@ -100,9 +100,9 @@ Focus: reproducible geospatial modeling, functional programming, FAIR data infra
 
 [All members and full profiles →](/people/)
 
-### Mentorship Workflow
+### Teaching Materials & Course Activities
 
-> We use **Notion** for mentorship, lecture materials, and project tracking:  
+> Our full teaching materials live in the open-access books of the [e-books](/ebooks/) page (published under **lambdageo-edu**). **Notion** is used only to post course activities and basic course information:  
 > [profsergiocosta.notion.site](https://profsergiocosta.notion.site)
 
 ### Join LambdaGeo
