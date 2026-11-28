@@ -60,7 +60,7 @@ Textbooks for undergraduate Computer Science and Computer Engineering students, 
 
 - **[Compiladores com Nand2Tetris: do zero ao Hack](https://lambdageo-edu.github.io/book-compiladores-com-nand2tetris/)** — Complete compiler construction (Jack → VM → Assembly), inspired by the Nand2Tetris curriculum. Prerequisite: *Estrutura de Dados*.
 
-- **[Engenharia de Software](https://lambdageo-edu.github.io/book-engenharia-de-software/)** — Software processes, requirements engineering, architecture, testing, and CI/CD pipelines.
+- **[Desenvolvimento de Software](https://lambdageo-edu.github.io/book-desenvolvimento-de-software/)** — From requirements to delivery and maintenance: software processes, design and architecture, testing, CI/CD pipelines, and technical debt, with security and critical use of AI.
 
 - **[Tutoriais LambdaGeo](https://lambdageo-edu.github.io/lambdageo-tutorials/)** — Guided hands-on practice with Docker, Clojure, Elixir, and Haskell; complements the assessment projects from the IPF book.
 
