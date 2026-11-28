@@ -114,12 +114,12 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "https://lambdageo-edu.github.io/book-introducao-ao-computador/";
               },
-            },{id: "dropdown-engenharia-de-software",
-              title: "Engenharia de Software",
+            },{id: "dropdown-desenvolvimento-de-software",
+              title: "Desenvolvimento de Software",
               description: "",
               section: "Dropdown",
               handler: () => {
-                window.location.href = "https://lambdageo-edu.github.io/book-engenharia-de-software/";
+                window.location.href = "https://lambdageo-edu.github.io/book-desenvolvimento-de-software/";
               },
             },{id: "nav-teaching",
           title: "teaching",
