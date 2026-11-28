@@ -25,8 +25,8 @@ children:
     permalink: https://lambdageo-edu.github.io/book-paradigmas-de-programacao/
   - title: Introdução ao Computador
     permalink: https://lambdageo-edu.github.io/book-introducao-ao-computador/
-  - title: Engenharia de Software
-    permalink: https://lambdageo-edu.github.io/book-engenharia-de-software/
+  - title: Desenvolvimento de Software
+    permalink: https://lambdageo-edu.github.io/book-desenvolvimento-de-software/
 ---
 
 Open-access textbooks covering **core topics** of an undergraduate Computer Science curriculum, plus a specialized geospatial track. All books are published with [MkDocs + Material](https://squidfunk.github.io/mkdocs-material/) and hosted for free on GitHub Pages.
