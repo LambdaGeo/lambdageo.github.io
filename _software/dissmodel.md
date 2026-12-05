@@ -4,14 +4,14 @@ title: DisSModel
 description: A Discrete Spatial Modeling framework for Python.
 importance: 1
 category: Libraries
-github: https://github.com/LambdaGeo/dissmodel
+github: https://github.com/dissmodel/dissmodel
 kind: "Python library"
 img: "assets/img/software/dissmodel-cover.png"
 doi: "10.5281/zenodo.23246106"
 pypi: "https://pypi.org/project/dissmodel/"
 docs: "https://dissmodel.github.io/"
-joss: "https://joss.theoj.org/papers/46522bc30d2dbec6b509d2dc487170ec"
-citation: "Costa, S. S., & Santos Junior, N. de J. (2025). <em>DisSModel: A Discrete Spatial Modeling Framework for Python</em> [Computer software]. LambdaGeo, Federal University of Maranhão (UFMA)."
+joss: "https://doi.org/10.21105/joss.10827"
+citation: "Costa, S. S., de Santos Jr., N. J., Sousa, F. M., & da Bezerra, D. S. (2026). DisSModel: A Python Framework for Spatially Explicit Dynamic Modeling. <em>Journal of Open Source Software</em>, 11(128), 10827. https://doi.org/10.21105/joss.10827"
 ---
 
 ## DisSModel: Discrete Spatial Modeling in Python
@@ -85,4 +85,4 @@ env.run(30)
 
 ---
 
-[View on GitHub](https://github.com/LambdaGeo/dissmodel) · [Documentation](https://dissmodel.github.io/)
+[View on GitHub](https://github.com/dissmodel/dissmodel) · [Documentation](https://dissmodel.github.io/)
