@@ -31,7 +31,7 @@ Segundo relatos, Linus Torvalds diz que 100% do código de quem fala em "99% esc
 
 ## Onde o projeto continua valendo
 
-No meu app, ninguém depende de mim, não há prazo nem orçamento, e errar custa pouco. Isso é hobby. Fora dele, os recursos são sempre limitados: pessoas, tempo e dinheiro nunca sobram, e ainda há prazos, usuários reais e um sistema que precisa ser mantido por anos. Isso é, em essência, o que chamamos de projeto: entregar valor com recursos limitados. E isso não muda com a IA.
+No meu app, ninguém depende de mim, não há prazo nem orçamento, e um erro só afeta a mim. Isso é hobby. Fora dele, os recursos são sempre limitados: pessoas, tempo e dinheiro nunca sobram, e ainda há prazos, usuários reais e um sistema que precisa ser mantido por anos. Isso é, em essência, o que chamamos de projeto: entregar valor com recursos limitados. E isso não muda com a IA.
 
 O que muda é o time. Agora a IA faz parte dele, e ainda não sabemos bem como lidar com isso: o que delegar, como revisar, quem responde pelo resultado, como dividir o trabalho entre pessoas e agentes, como estimar prazo. Além disso, a IA é cara. Assinaturas, uso e tempo de revisão entram na conta do projeto como qualquer outro recurso, limitado como os demais.
 
