@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Não codificar, outra vez? Uma conversa sobre o que ainda não sabemos"
+title: "Não codificar, outra vez? O que muda e o que fica"
 date: 2026-12-06
 categories: ensino
 tags: [desenvolvimento-de-software, ia, vibe-coding, ensino, brooks]
