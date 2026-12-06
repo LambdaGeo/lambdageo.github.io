@@ -132,7 +132,7 @@ ninja.data = [{
         
           title: "Não codificar, outra vez? O que muda e o que fica",
         
-        description: "Antes de dar pela primeira vez a disciplina Projeto e Desenvolvimento de Software, uma reflexão sobre as ondas de &#39;não precisar codificar&#39;, da era do RAD ao vibe coding.",
+        description: "Das ondas de &#39;não codificar&#39; ao vibe coding: o que muda e o que fica no projeto de software quando a IA entra no time e os recursos continuam limitados.",
         section: "Posts",
         handler: () => {
           
