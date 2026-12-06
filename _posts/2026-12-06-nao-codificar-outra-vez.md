@@ -51,13 +51,10 @@ As aulas terão muita discussão. Vou apresentar técnicas e discutir cada uma, 
 4. O que quem desenvolve software ainda precisará saber fazer daqui a dez anos?
 5. O código vai perder valor, como já se dizia nos anos 2000, ou o pêndulo vai voltar?
 
-Se quiser conversar, escreva para `[contato]`. Vou ler tudo com interesse.
-
 ## Referências
 
 - BROOKS, F. P. _No Silver Bullet: Essence and Accident in Software Engineering_. IEEE Computer, 1987.
 - BROOKS, F. P. _The Mythical Man-Month_. Addison-Wesley, 1975.
-- Relatos da fala de Torvalds, Open Source Summit North America, 2026: [Techstrong.ai](https://techstrong.ai/articles/open-source-makes-bugs-shallow-linus-torvalds-says-ai-makes-them-public/), [OfficeChai](https://officechai.com/ai/get-angry-when-people-say-90-of-our-code-written-by-ai-because-100-of-it-was-already-written-by-compilers-linus-torvalds/).
+- BROCKMEIER, J. [Dirk and Linus discuss AI and kernel development](https://lwn.net/Articles/1073761/). LWN.net, 25 maio 2026 (Open Source Summit North America).
+- Outros relatos da mesma fala de Torvalds: [Techstrong.ai](https://techstrong.ai/articles/open-source-makes-bugs-shallow-linus-torvalds-says-ai-makes-them-public/), [OfficeChai](https://officechai.com/ai/get-angry-when-people-say-90-of-our-code-written-by-ai-because-100-of-it-was-already-written-by-compilers-linus-torvalds/).
 - [Vibe coding, Wikipedia](https://en.wikipedia.org/wiki/Vibe_coding).
-
-<!-- TODO antes de publicar: preencher [contato]; adicionar o link do LWN nas referências de Torvalds; conferir datas e afirmações históricas. -->
