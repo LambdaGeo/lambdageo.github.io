@@ -128,7 +128,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/teaching/";
           },
-        },{id: "post-edital-de-seleção-para-o-mestrado-em-ciência-e-tecnologia-ambiental-ppgc-amp-tamb-ufma-ingresso-em-2027",
+        },{id: "post-não-codificar-outra-vez-uma-conversa-sobre-o-que-ainda-não-sabemos",
+        
+          title: "Não codificar, outra vez? Uma conversa sobre o que ainda não sabemos",
+        
+        description: "Antes de dar pela primeira vez a disciplina Projeto e Desenvolvimento de Software, uma reflexão sobre as ondas de &#39;não precisar codificar&#39;, da era do RAD ao vibe coding.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/nao-codificar-outra-vez/";
+          
+        },
+      },{id: "post-edital-de-seleção-para-o-mestrado-em-ciência-e-tecnologia-ambiental-ppgc-amp-tamb-ufma-ingresso-em-2027",
         
           title: "Edital de seleção para o Mestrado em Ciência e Tecnologia Ambiental (PPGC&amp;TAmb/UFMA) –...",
         
