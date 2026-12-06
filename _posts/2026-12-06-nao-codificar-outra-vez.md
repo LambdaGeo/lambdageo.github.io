@@ -5,7 +5,7 @@ date: 2026-12-06
 categories: ensino
 tags: [desenvolvimento-de-software, ia, vibe-coding, ensino, brooks]
 permalink: /blog/nao-codificar-outra-vez/
-description: "Antes de dar pela primeira vez a disciplina Projeto e Desenvolvimento de Software, uma reflexão sobre as ondas de 'não precisar codificar', da era do RAD ao vibe coding."
+description: "Das ondas de 'não codificar' ao vibe coding: o que muda e o que fica no projeto de software quando a IA entra no time e os recursos continuam limitados."
 author: Sergio Souza Costa
 ---
 
