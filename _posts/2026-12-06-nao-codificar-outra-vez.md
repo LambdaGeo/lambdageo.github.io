@@ -29,6 +29,12 @@ Fortran e COBOL, nos anos 1950, já prometiam isso. Vieram as linguagens de quar
 
 Segundo relatos, Linus Torvalds diz que 100% do código de quem fala em "99% escrito por IA" já era escrito por compiladores. Estima que a IA multiplique a produtividade por dez e os compiladores, por mil, e que ela "não está mudando a programação". A analogia é boa e tem limites: um compilador é determinístico e tem especificação, e com a IA quem entrega responde pelo resultado.
 
+## Onde o projeto continua valendo
+
+No meu app, ninguém depende de mim, não há prazo nem orçamento, e errar custa pouco. Muda tudo quando há uma equipe, recursos limitados, prazos, tempo e dinheiro em jogo, usuários reais e um sistema que precisa ser mantido por anos. O problema deixa de ser só gerar código. Passa a ser coordenar pessoas, negociar requisitos, priorizar o que cabe e decidir o que não fazer, equilibrando custo, prazo, qualidade e risco.
+
+É aí que acredito, e é uma hipótese, que projeto e engenharia de software mantêm seu valor alto, talvez até maior. A IA acelera a geração de código, e com ela a velocidade com que se acumulam decisões ruins. A experiência em projeto requer julgamento sobre trade-offs, e esse julgamento vem de ver sistemas darem certo e errado ao longo do tempo. É algo que se constrói decidindo, errando e conversando com quem vive o problema.
+
 ## Como estou me preparando
 
 Em três frentes. Estou construindo por _vibe coding_ um app que queria fazer havia uns dez anos. Sou o único usuário, numa rede privada, um contexto de baixo risco em que eu não tomaria as mesmas decisões se ele tivesse milhares de usuários. Como sou eu quem decide o que ele faz, ganhou coerência, e isso me lembrou a integridade conceitual de Brooks.
