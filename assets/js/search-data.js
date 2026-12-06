@@ -128,9 +128,9 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/teaching/";
           },
-        },{id: "post-não-codificar-outra-vez-uma-conversa-sobre-o-que-ainda-não-sabemos",
+        },{id: "post-não-codificar-outra-vez-o-que-muda-e-o-que-fica",
         
-          title: "Não codificar, outra vez? Uma conversa sobre o que ainda não sabemos",
+          title: "Não codificar, outra vez? O que muda e o que fica",
         
         description: "Antes de dar pela primeira vez a disciplina Projeto e Desenvolvimento de Software, uma reflexão sobre as ondas de &#39;não precisar codificar&#39;, da era do RAD ao vibe coding.",
         section: "Posts",
