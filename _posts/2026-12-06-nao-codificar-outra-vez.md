@@ -31,9 +31,9 @@ Segundo relatos, Linus Torvalds diz que 100% do código de quem fala em "99% esc
 
 ## Onde o projeto continua valendo
 
-No meu app, ninguém depende de mim, não há prazo nem orçamento, e errar custa pouco. Muda tudo quando há uma equipe, recursos limitados, prazos, tempo e dinheiro em jogo, usuários reais e um sistema que precisa ser mantido por anos. O problema deixa de ser só gerar código. Passa a ser coordenar pessoas, negociar requisitos, priorizar o que cabe e decidir o que não fazer, equilibrando custo, prazo, qualidade e risco.
+No meu app, ninguém depende de mim, não há prazo nem orçamento, e errar custa pouco. Isso é hobby. Fora dele, os recursos são sempre limitados: pessoas, tempo e dinheiro nunca sobram, e ainda há prazos, usuários reais e um sistema que precisa ser mantido por anos. Isso é, em essência, o que chamamos de projeto: entregar valor com recursos limitados. O problema deixa de ser só gerar código e passa a ser coordenar pessoas, negociar requisitos, priorizar o que cabe e decidir o que não fazer, equilibrando custo, prazo, qualidade e risco.
 
-É aí que acredito, e é uma hipótese, que projeto e engenharia de software mantêm seu valor alto, talvez até maior. A IA acelera a geração de código, e com ela a velocidade com que se acumulam decisões ruins. A experiência em projeto requer julgamento sobre trade-offs, e esse julgamento vem de ver sistemas darem certo e errado ao longo do tempo. É algo que se constrói decidindo, errando e conversando com quem vive o problema.
+Por isso acredito, e é uma hipótese, que projeto e engenharia de software mantêm seu valor alto, talvez até maior. A IA acelera a geração de código, e com ela a velocidade com que se acumulam decisões ruins. A experiência em projeto requer julgamento sobre trade-offs, e esse julgamento vem de ver sistemas darem certo e errado ao longo do tempo. É algo que se constrói decidindo, errando e conversando com quem vive o problema. É disso que trata a disciplina.
 
 ## Como estou me preparando
 
