@@ -41,7 +41,7 @@ Nesse cenário, a experiência em projeto requer julgamento sobre _trade-offs_, 
 
 Estou me preparando em três frentes. Primeiro, estou construindo por _vibe coding_ um app que queria fazer havia uns dez anos. Sou o único usuário, numa rede privada, um contexto de baixo risco em que eu não tomaria as mesmas decisões se ele tivesse milhares de usuários. Como sou eu quem decide o que ele faz, ele ganhou coerência, e isso me lembrou a integridade conceitual de Brooks.
 
-Segundo, estou reescrevendo o livro aberto [_Desenvolvimento de Software_](https://lambdageo-edu.github.io/book-desenvolvimento-de-software/), feito com ajuda de IA e em revisão por mim, o que está dito na primeira página. Ele discute o uso de IA em cada etapa e o ilustra com um exemplo único, o TaskFlow. Críticas e sugestões são bem-vindas.
+Segundo, estou reescrevendo o livro aberto [_Desenvolvimento de Software_](https://lambdageo-edu.github.io/book-desenvolvimento-de-software/), que está sendo construído com apoio de inteligência artificial, a partir de alguns materiais meus, e revisado por mim, o que está dito na primeira página. Ele discute o uso de IA em cada etapa e o ilustra com um exemplo único, o TaskFlow. Críticas e sugestões são bem-vindas.
 
 Por fim, estou lendo e relendo livros que envelheceram bem: os textos de Brooks, _The Pragmatic Programmer_, _The Missing README_, _Refactoring_ e _Working Effectively with Legacy Code_.
 
