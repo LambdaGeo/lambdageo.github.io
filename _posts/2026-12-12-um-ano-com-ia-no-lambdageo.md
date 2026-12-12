@@ -17,25 +17,14 @@ Em março, contei aqui [como comecei a usar IA para dar o último passo em proje
 - **Um ecossistema em volta do DisSModel.** O [DisSLUCC](https://pypi.org/project/disslucc/), para mudança de uso e cobertura da terra, e o [DisSCube](https://pypi.org/project/disscube/), para cubos de dados descritos em TOML, estão no PyPI. Em 9 de dezembro saíram as extensões [dissmodel-ca](https://pypi.org/project/dissmodel-ca/), [dissmodel-sysdyn](https://pypi.org/project/dissmodel-sysdyn/) e [dissmodel-abm](https://pypi.org/project/dissmodel-abm/), com os 41 modelos dos pacotes `ca`, `sysdyn` e `logo` do TerraME portados para Python.
 - **Dois artigos submetidos.** Mandei para revistas internacionais dois artigos que usam o ecossistema DisSModel. Agora é esperar a revisão.
 - **Verificação contra o original.** Os modelos portados foram rodados lado a lado com o TerraME 2.0.1. Nos determinísticos, comparo os números passo a passo. Nos que têm sorteio, comparo distribuições de muitas execuções, com critérios escritos antes de rodar e com controles negativos: versões erradas de propósito, que o teste precisa reprovar.
-- **Livros abertos.** São [oito livros em português](/ebooks/) na organização lambdageo-edu, de programação em C a compiladores com nand2tetris, todos ainda em revisão. <!-- PARA VOCÊ DECIDIR: confirmar se todos os oito foram escritos com apoio de IA, como diz o de Desenvolvimento de Software, para poder escrever isso aqui. -->
+- **Livros abertos.** São [oito livros em português](/ebooks/) na organização lambdageo-edu, de programação em C a compiladores com nand2tetris, todos ainda em revisão.
 - **Registros no INPI.** O QGISSPARQL e o rdfmapper, dois dos projetos que eu citava no post de março, foram registrados como software no INPI.
 - **O grupo cresceu.** Recebemos três bolsistas de iniciação científica (PIBIC e PIBITI), que vão trabalhar no ecossistema DisSModel.
 - **O grupo na rede.** O domínio lambdageo.ufma.br, este site e o blog, com tutoriais de Haskell, Clojure e Elixir para as disciplinas.
 
-<!--
-PARA VOCÊ DECIDIR, antes de publicar. Itens do planejamento que deixei de fora por não parecerem públicos:
-- Nomes das revistas dos artigos submetidos e os artigos em escrita (dados abertos, EcoSense).
-- Nomes dos bolsistas e dos alunos (artigos do Thomas e do Luís Fernando).
-- O pedido de registro do fielddash, ainda em andamento.
-- A contagem de repositórios do ano (75 criados, 54 públicos), que revela quantos são privados.
-- Cotidia e IQITech.
--->
-
 ## O que a IA fez
 
 Ela fez muito do trabalho que antes travava os projetos no último passo. Escreveu e traduziu documentação, preparou pacotes para o PyPI e para o repositório de plugins do QGIS, ajudou a portar código, escreveu testes e scripts de comparação e rascunhou capítulos dos livros. Até este site passou por ela esta semana: a IA tirou as páginas de exemplo do tema que ainda estavam no ar e preparou as mudanças para eu revisar antes de entrarem.
-
-<!-- PARA VOCÊ DECIDIR: confirmar esta lista. Só você sabe o que a IA fez de fato em cada frente (por exemplo, se ela portou os modelos do TerraME ou só ajudou nos testes). Melhor uma lista menor e exata. -->
 
 O ganho é real. Coisas que ficariam paradas por falta de uma tarde livre andaram. Mas o ganho tem um preço que não aparece no primeiro dia: cada coisa criada precisa ser revisada, entendida e mantida por alguém.
 
