@@ -7,7 +7,7 @@ first_name: Sérgio
 middle_name: S.
 last_name: Costa
 contact_note: >
-  Email is the best way to reach me — I usually reply within a few business days.
+  Email is the best way to reach us — we usually reply within a few business days.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   LambdaGeo is a research group at the Federal University of Maranhão (UFMA) working at the
   intersection of Computer Engineering, Geosciences, and Open Science — reproducible geospatial
@@ -15,9 +15,9 @@ description: > # the ">" symbol means to ignore newlines until "footer_text:"
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-  Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.
 keywords: geospatial modeling, semantic web, linked data, GIS, land use change, FAIR data, open science, UFMA # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
+copyright_holder: LambdaGeo, Federal University of Maranhão (UFMA) # name shown after © in the footer
 icon: logo-icon.png # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
 url: https://lambdageo.ufma.br # the base hostname & protocol for your site
@@ -70,9 +70,9 @@ max_width: 1100px
 # -----------------------------------------------------------------------------
 # Display links to the page with a preview object on social media.
 # see https://schema.org/docs/faq.html for more information
-serve_og_meta: false # Include Open Graph meta tags in the HTML head
-serve_schema_org: false # Include Schema.org in the HTML head
-og_image: # The site-wide (default for all links) Open Graph preview image
+serve_og_meta: true # Include Open Graph meta tags in the HTML head
+serve_schema_org: true # Include Schema.org in the HTML head
+og_image: https://lambdageo.ufma.br/assets/img/og-image.png # The site-wide (default for all links) Open Graph preview image
 
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification
@@ -195,6 +195,13 @@ kramdown:
 # Includes & excludes
 include: ["_pages", "_scripts"]
 exclude:
+  - AGENTS.md
+  - ANALYTICS.md
+  - CLAUDE.md
+  - QUICKSTART.md
+  - SEO.md
+  - TROUBLESHOOTING.md
+  - requirements.txt
   - bin/
   - CONTRIBUTING.md
   - CUSTOMIZE.md
@@ -209,7 +216,6 @@ exclude:
   - lighthouse_results/
   - package.json
   - package-lock.json
-  - _pages/about_einstein.md
   - purgecss.config.js
   - README.md
   - readme_preview/
@@ -663,9 +669,7 @@ third_party_libraries:
 # Get external JSON data
 # -----------------------------------------------------------------------------
 
-jekyll_get_json:
-  - data: resume
-    json: assets/json/resume.json # it can also be an url
+jekyll_get_json: [] # no external JSON data (the theme's sample resume.json was removed)
 
 jsonresume:
   - basics

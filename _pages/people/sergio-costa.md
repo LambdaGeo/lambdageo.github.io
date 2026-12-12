@@ -95,7 +95,7 @@ Research profiles, code, talks and writing. Course materials (updated during the
     "worksFor": { "@type": "CollegeOrUniversity", "name": "Universidade Federal do Maranhão (UFMA)", "url": "https://www.ufma.br" },
     "memberOf": [
       { "@type": "ResearchOrganization", "name": "LambdaGeo Research Group", "sameAs": "http://dgp.cnpq.br/dgp/espelhogrupo/771872" },
-      { "@type": "EducationalOccupationalProgram", "name": "Graduate Program in Environmental Science and Technology (PPGC&TAmb/UFMA)", "url": "https://ppgctamb.ufma.br/" },
+      { "@type": "EducationalOccupationalProgram", "name": "Graduate Program in Environmental Science and Technology (PPGC&TAmb/UFMA)", "url": "https://ppgctamb.ufma.br/" }
     
     ],
     "alumniOf": { "@type": "ResearchOrganization", "name": "Instituto Nacional de Pesquisas Espaciais (INPE)" },
