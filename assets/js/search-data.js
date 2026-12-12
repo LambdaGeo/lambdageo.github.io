@@ -128,7 +128,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/teaching/";
           },
-        },{id: "post-não-codificar-outra-vez-o-que-muda-e-o-que-fica",
+        },{id: "post-um-ano-depois-o-que-a-ia-fez-e-o-que-ficou-comigo-no-lambdageo",
+        
+          title: "Um ano depois: o que a IA fez, e o que ficou comigo,...",
+        
+        description: "Balanço de 2026: do lançamento do site em março ao DisSModel no JOSS, o que mudou quando a IA entrou no trabalho do grupo e o que continuou sendo trabalho meu.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/um-ano-com-ia-no-lambdageo/";
+          
+        },
+      },{id: "post-não-codificar-outra-vez-o-que-muda-e-o-que-fica",
         
           title: "Não codificar, outra vez? O que muda e o que fica",
         
