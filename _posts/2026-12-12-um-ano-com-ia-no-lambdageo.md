@@ -15,18 +15,20 @@ Em março, contei aqui [como comecei a usar IA para dar o último passo em proje
 
 - **DisSModel no JOSS.** O artigo do framework foi submetido em fevereiro e publicado em 4 de dezembro no _Journal of Open Source Software_ ([doi:10.21105/joss.10827](https://doi.org/10.21105/joss.10827)).
 - **Um ecossistema em volta do DisSModel.** O [DisSLUCC](https://pypi.org/project/disslucc/), para mudança de uso e cobertura da terra, e o [DisSCube](https://pypi.org/project/disscube/), para cubos de dados descritos em TOML, estão no PyPI. Em 9 de dezembro saíram as extensões [dissmodel-ca](https://pypi.org/project/dissmodel-ca/), [dissmodel-sysdyn](https://pypi.org/project/dissmodel-sysdyn/) e [dissmodel-abm](https://pypi.org/project/dissmodel-abm/), com os 41 modelos dos pacotes `ca`, `sysdyn` e `logo` do TerraME portados para Python.
+- **Dois artigos submetidos.** Mandei para revistas internacionais dois artigos que usam o ecossistema DisSModel. Agora é esperar a revisão.
 - **Verificação contra o original.** Os modelos portados foram rodados lado a lado com o TerraME 2.0.1. Nos determinísticos, comparo os números passo a passo. Nos que têm sorteio, comparo distribuições de muitas execuções, com critérios escritos antes de rodar e com controles negativos: versões erradas de propósito, que o teste precisa reprovar.
 - **Livros abertos.** São [oito livros em português](/ebooks/) na organização lambdageo-edu, de programação em C a compiladores com nand2tetris, todos ainda em revisão. <!-- PARA VOCÊ DECIDIR: confirmar se todos os oito foram escritos com apoio de IA, como diz o de Desenvolvimento de Software, para poder escrever isso aqui. -->
+- **Registros no INPI.** O QGISSPARQL e o rdfmapper, dois dos projetos que eu citava no post de março, foram registrados como software no INPI.
+- **O grupo cresceu.** Recebemos três bolsistas de iniciação científica (PIBIC e PIBITI), que vão trabalhar no ecossistema DisSModel.
 - **O grupo na rede.** O domínio lambdageo.ufma.br, este site e o blog, com tutoriais de Haskell, Clojure e Elixir para as disciplinas.
 
 <!--
 PARA VOCÊ DECIDIR, antes de publicar. Itens do planejamento que deixei de fora por não parecerem públicos:
-- Artigos em revisão ou aguardando resultado (Big Earth Data, ReScience C, SBSR) e os em escrita (dados abertos, EcoSense).
-- Registros no INPI (QGISSPARQL e rdfmapper registrados; fielddash com pedido em andamento).
-- Os três bolsistas de iniciação científica e os nomes de alunos (artigos do Thomas e do Luís Fernando).
+- Nomes das revistas dos artigos submetidos e os artigos em escrita (dados abertos, EcoSense).
+- Nomes dos bolsistas e dos alunos (artigos do Thomas e do Luís Fernando).
+- O pedido de registro do fielddash, ainda em andamento.
 - A contagem de repositórios do ano (75 criados, 54 públicos), que revela quantos são privados.
 - Cotidia e IQITech.
-Se algum já for público, dá para entrar na lista acima em uma linha.
 -->
 
 ## O que a IA fez
