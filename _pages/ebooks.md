@@ -13,45 +13,30 @@ children:
     permalink: https://lambdageo.github.io/geospatial-modeling-python/
   - title: Tutoriais LambdaGeo
     permalink: https://lambdageo-edu.github.io/lambdageo-tutorials/
-  - title: C para Programadores Python e VisuAlg
-    permalink: https://lambdageo-edu.github.io/book-introducao-a-programacao-c/
   - title: Estrutura de Dados
     permalink: https://lambdageo-edu.github.io/book-estrutura-de-dados/
   - title: Introdução à Programação Funcional (IPF)
     permalink: https://lambdageo-edu.github.io/book-introducao-a-programacao-funcional/
   - title: Compiladores com Nand2Tetris
     permalink: https://lambdageo-edu.github.io/book-compiladores-com-nand2tetris/
-  - title: Paradigmas de Programação
-    permalink: https://lambdageo-edu.github.io/book-paradigmas-de-programacao/
-  - title: Introdução ao Computador
-    permalink: https://lambdageo-edu.github.io/book-introducao-ao-computador/
   - title: Desenvolvimento de Software
     permalink: https://lambdageo-edu.github.io/book-desenvolvimento-de-software/
 ---
 
 Open-access textbooks covering **core topics** of an undergraduate Computer Science curriculum, plus a specialized geospatial track. All books are published with [MkDocs + Material](https://squidfunk.github.io/mkdocs-material/) and hosted for free on GitHub Pages.
 
-> 🌐 **Language note:** The books themselves are in Portuguese, as they were developed for Brazilian undergraduate and graduate courses. This index page is in English to align with the international standards of the LambdaGeo research group.
+> 🌐 **Language note:** Most books are in Portuguese, as they were developed for Brazilian undergraduate and graduate courses; *Geospatial Modeling in Python* is in English. This index page is in English to align with the international standards of the LambdaGeo research group.
 
 ---
 
-## 🧭 Computing Track (8 books)
+## 🧭 Computing Track (5 books)
 
 Textbooks for undergraduate Computer Science and Computer Engineering students, organized by prerequisites.
-
-### 📘 Series: Foundations
-*No CS prerequisites — entry point.*
-
-- **[C para Programadores Python e VisuAlg](https://lambdageo-edu.github.io/book-introducao-a-programacao-c/)** — A C language primer through comparative mapping with Python and VisuAlg. Prerequisite: basic proficiency in Python and/or VisuAlg.
-
-- **[Introdução ao Computador](https://lambdageo-edu.github.io/book-introducao-ao-computador/)** — Data representation, computer architecture, and operating systems fundamentals, without programming. Designed primarily for the continuing education of in-service teachers (PROFCOMP).
 
 ### 📙 Series: Computing Core
 *Requires an introductory programming course.*
 
-- **[Estrutura de Dados](https://lambdageo-edu.github.io/book-estrutura-de-dados/)** — Stacks, queues, linked lists, trees (BST/AVL), and sorting algorithms, implemented in C. Prerequisite: *C para Programadores Python e VisuAlg*.
-
-- **[Paradigmas de Programação](https://lambdageo-edu.github.io/book-paradigmas-de-programacao/)** — Programming paradigms and object-oriented programming using Java.
+- **[Estrutura de Dados](https://lambdageo-edu.github.io/book-estrutura-de-dados/)** — Stacks, queues, linked lists, trees (BST/AVL), and sorting algorithms, implemented in C. Prerequisite: an introductory course in C.
 
 - **[Introdução à Programação Funcional (IPF)](https://lambdageo-edu.github.io/book-introducao-a-programacao-funcional/)** — Concepts and practical applications in Haskell, Clojure, and Elixir.
 
@@ -92,8 +77,7 @@ An introductory course textbook and a hands-on book on geographic data science a
 - Feel free to use, modify, and redistribute (please check individual licenses).
 
 ### For Self-Learners
-- Start with **Introdução ao Computador** (no prerequisites).
-- Or jump to **C para Programadores Python** if you already have basic programming knowledge.
+- If you already know how to program in C, start with **Estrutura de Dados**.
 - For geospatial topics, begin with **Introdução ao Geoprocessamento e Sensoriamento Remoto** (no programming required), then **Geospatial Modeling in Python**.
 
 ---
@@ -102,12 +86,11 @@ An introductory course textbook and a hands-on book on geographic data science a
 
 | Category | Books | Language | Format |
 | --- | --- | --- | --- |
-| Foundations | 2 | Portuguese | Web + Jupyter |
-| Computing Core | 3 | Portuguese | Web + Jupyter |
+| Computing Core | 2 | Portuguese | Web + Jupyter |
 | Advanced | 3 | Portuguese | Web + Jupyter |
 | Geospatial | 2 | Portuguese | Web + Jupyter |
 
-**Total: 10 open books** · All free · All on GitHub Pages · All with source code available.
+**Total: 7 open books** · All free · All on GitHub Pages · All with source code available.
 
 ---
 
