@@ -25,7 +25,7 @@ children:
 
 Open-access textbooks covering **core topics** of an undergraduate Computer Science curriculum, plus a specialized geospatial track. All books are published with [MkDocs + Material](https://squidfunk.github.io/mkdocs-material/) and hosted for free on GitHub Pages.
 
-> 🌐 **Language note:** The books themselves are in Portuguese, as they were developed for Brazilian undergraduate and graduate courses. This index page is in English to align with the international standards of the LambdaGeo research group.
+> 🌐 **Language note:** Most books are in Portuguese, as they were developed for Brazilian undergraduate and graduate courses; *Geospatial Modeling in Python* is in English. This index page is in English to align with the international standards of the LambdaGeo research group.
 
 ---
 
