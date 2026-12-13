@@ -48,7 +48,6 @@ For a complete list of my teaching materials, including labs, workshops, and tut
 - **Paradigms Covered**: Imperative, Object-Oriented, Functional (Haskell), Logic
 - **Focus**: Comparative analysis of paradigms; when and why to choose each approach for scientific computing problems
 - **International value**: Prepares students for diverse codebases and research environments that mix paradigms (e.g., data engineering pipelines).
-- **Ebook**: [Paradigmas de Programação](https://lambdageo-edu.github.io/book-paradigmas-de-programacao/)
 
 ### λ Functional Programming
 
@@ -81,4 +80,3 @@ For a complete list of my teaching materials, including labs, workshops, and tut
 - **Program**: Professional Master's (PROFCOMP)
 - **Focus**: Information representation, computer architecture fundamentals, operating system concepts for scientific workflows
 - **Course page**: [Disciplina: Introdução ao Computador](https://profsergiocosta.notion.site/Disciplina-Introdu-o-ao-Computador-311cce97509380b88a73d52065fad878)
-- **Ebook**: [Introdução ao Computador](https://lambdageo-edu.github.io/book-introducao-ao-computador/)
