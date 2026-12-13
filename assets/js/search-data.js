@@ -72,13 +72,6 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "https://lambdageo-edu.github.io/lambdageo-tutorials/";
               },
-            },{id: "dropdown-c-para-programadores-python-e-visualg",
-              title: "C para Programadores Python e VisuAlg",
-              description: "",
-              section: "Dropdown",
-              handler: () => {
-                window.location.href = "https://lambdageo-edu.github.io/book-introducao-a-programacao-c/";
-              },
             },{id: "dropdown-estrutura-de-dados",
               title: "Estrutura de Dados",
               description: "",
@@ -99,20 +92,6 @@ ninja.data = [{
               section: "Dropdown",
               handler: () => {
                 window.location.href = "https://lambdageo-edu.github.io/book-compiladores-com-nand2tetris/";
-              },
-            },{id: "dropdown-paradigmas-de-programação",
-              title: "Paradigmas de Programação",
-              description: "",
-              section: "Dropdown",
-              handler: () => {
-                window.location.href = "https://lambdageo-edu.github.io/book-paradigmas-de-programacao/";
-              },
-            },{id: "dropdown-introdução-ao-computador",
-              title: "Introdução ao Computador",
-              description: "",
-              section: "Dropdown",
-              handler: () => {
-                window.location.href = "https://lambdageo-edu.github.io/book-introducao-ao-computador/";
               },
             },{id: "dropdown-desenvolvimento-de-software",
               title: "Desenvolvimento de Software",
