@@ -8,12 +8,12 @@ github: https://github.com/lambdageo/rdfmapper
 kind: "Python library"
 img: "assets/img/software/rdfmapper-cover.png"
 pypi: "https://pypi.org/project/rdfmapper/"
-citation: 'Goiabeira, F. dos S., & Costa, S. S. (2026). <em>rdfmapper: A Declarative Object-RDF Mapper for Python</em> (Version 0.2.0) [Computer software]. <a href="https://github.com/lambdageo/rdfmapper">https://github.com/lambdageo/rdfmapper</a>'
+citation: 'Costa, S. S., Goiabeira, F. dos S., Sousa, S. M. de, & Sousa, M. V. D. (2026). <em>rdfmapper: A Declarative Object-RDF Mapper for Python</em> (Version 0.2.0) [Computer software]. Federal University of Maranhão (UFMA). INPI Registration BR512026003841-3. <a href="https://github.com/lambdageo/rdfmapper">https://github.com/lambdageo/rdfmapper</a>'
 ---
 
 ## Overview
 
-**Creators**: [Felipe Goiabeira](https://github.com/felipeguii) and [Sérgio Souza Costa](https://github.com/profsergiocosta)
+**Creators**: [Sérgio Souza Costa](https://github.com/profsergiocosta), [Felipe dos Santos Goiabeira](https://github.com/felipeguii), Suelen Melo de Sousa, and Mateus Vitor Duarte Sousa
 
 **rdfmapper** is a declarative Object-RDF Mapper for Python. It allows you to map Python classes to RDF graphs using decorators, inspired by ORM frameworks such as JPA and SQLAlchemy, without requiring you to write SPARQL or manipulate triples manually.
 
