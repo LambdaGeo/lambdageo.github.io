@@ -4,7 +4,7 @@ permalink: /ebooks/
 title: e-books
 description: Collection of open-access textbooks covering core Computer Science topics, geoprocessing and remote sensing, and geospatial modeling, published with MkDocs + Material.
 nav: true
-nav_order: 5
+nav_order: 8
 dropdown: true
 children:
   - title: Geoprocessamento e Sensoriamento Remoto

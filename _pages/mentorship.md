@@ -3,8 +3,8 @@ layout: page
 permalink: /mentorship/
 title: mentorship
 description: Over 13 years of fostering technical excellence and supervising undergraduate and graduate research.
-nav: false
-nav_order: 3
+nav: true
+nav_order: 4
 ---
 
 ### Impact at a Glance
