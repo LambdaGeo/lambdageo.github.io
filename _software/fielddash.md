@@ -17,6 +17,8 @@ citation: "Costa, S., Moura Lima, A., Luvizotto Santos, R., & Basso Jorge, M. (2
 
 **Creators**: Sérgio Souza Costa, André Moura Lima, Ricardo Luvizotto Santos and Marianna Basso Jorge (UFMA)
 
+**Software registration**: application filed with INPI (pending)
+
 **fielddash** builds interactive dashboards for **field data collection** (Epicollect5) directly from the **form schema**. Every question is identified by Epicollect's stable `ref`, and its input type (`radio`, `checkbox`, `integer`, `location`, …) automatically determines the filter, chart and map used to show it. Changing, adding or reordering questions in the form does not break the dashboard, and setting up a new survey requires only a YAML configuration file.
 
 Ready-to-use pages:

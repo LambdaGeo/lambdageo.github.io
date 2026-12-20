@@ -32,6 +32,7 @@ nav_order: 3
 <div class="people-section">
   <h2 class="people-heading">Graduate students</h2>
   <ul class="people-list">
+    <li><strong>Thomas Victor de Sousa Malheiros Rocha</strong> <span>Ph.D., Biodiversity and Biotechnology (BIONORTE, UFMA) · co-supervised · since 2025</span></li>
     <li><strong>José Magno Pinheiro Alves</strong> <span>Professional M.Sc., Environmental Science and Technology · since 2025</span></li>
 
   </ul>

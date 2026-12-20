@@ -11,9 +11,14 @@ nav_order: 3
 
 Since 2013, I have mentored **more than 40 students** in Computer Engineering. My leadership style focuses on "hands-on" software engineering, bridging the gap between academic theory and industry-ready implementations in **AI, Data Engineering, and GIS**.
 
-### Graduate Supervision (Master's)
+### Graduate Supervision
 
-#### Completed Dissertations
+#### Doctoral Co-supervision (Ongoing)
+
+- **Thomas Victor de Sousa Malheiros Rocha** (Started 2025) — _Research topic: comparative assessment of land use and land cover data and its effect on greenhouse gas emission estimates in the Amazon._ **Program:** Ph.D. in Biodiversity and Biotechnology (BIONORTE Network, UFMA).  
+  **Role:** Co-supervisor; principal supervisor: Prof. Dr. Celso Henrique Leite Silva Júnior.
+
+#### Completed Master's Dissertations
 
 - **Thomas Victor de S. M. Rocha** (2025) — _Land Use and Cover Classification Accuracy: A Case Study in the São Luís Region using MAPBIOMAS Data._ **Program:** M.Sc. in Environmental Science and Technology (PPGC&TAmb/UFMA).  
   **Funding:** FAPEMA Fellowship.
@@ -21,7 +26,7 @@ Since 2013, I have mentored **more than 40 students** in Computer Engineering. M
 - **Luís Fernando C. da Silva Correia** (2025) — _Deforestation Expansion in the Maranhão Cerrado: A Spatiotemporal Analysis (2001–2023)._ **Program:** M.Sc. in Environmental Science and Technology (PPGC&TAmb/UFMA).  
   **Funding:** FAPEMA Fellowship.
 
-#### Ongoing Research
+#### Ongoing Master's Research
 
 - **José Magno Pinheiro Alves** (Started 2025) — _Development of a Cost-Benefit Climate Monitoring System for In Situ Data Collection._ **Program:** Professional M.Sc. in Environmental Science and Technology.  
   **Role:** Principal Supervisor.

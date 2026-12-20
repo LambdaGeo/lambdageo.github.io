@@ -34,6 +34,8 @@ latest_posts:
 
 We develop reproducible, open-source tools for spatial simulation, semantic data integration, and environmental modeling — and we publish all our teaching materials as free, open books.
 
+> 🇧🇷 **Em português:** o **LambdaGeo** é um grupo de pesquisa da Universidade Federal do Maranhão (UFMA), registrado no Diretório de Grupos de Pesquisa do CNPq. Desenvolvemos ferramentas abertas e reprodutíveis para simulação espacial, integração de dados semânticos e modelagem ambiental, como o DisSModel, e publicamos nossos materiais de ensino como livros abertos. Os posts do [blog](/blog/) são em português.
+
 > _How can geospatial models be built so that others can understand, reuse, and trust them?_
 
 ---
@@ -43,6 +45,8 @@ We develop reproducible, open-source tools for spatial simulation, semantic data
 ### 🌍 Dynamic Spatial Modelling
 
 Our flagship research area — modern, Python-native tools for discrete spatial simulation (Cellular Automata, System Dynamics, and Land Use & Cover Change).
+
+_SDGs: 13 Climate Action · 14 Life Below Water · 15 Life on Land_
 
 **Main project: [DisSModel](https://dissmodel.github.io/) and [DisSLUCC](https://dissmodel.github.io/disslucc/)** — an independent Python alternative to INPE's TerraME/LuccME, which remain the reference.
 
@@ -72,6 +76,8 @@ Ongoing interests with less active focus today, but part of the group's intellec
 
 We bridge **Linked Open Data (LOD)** with **Geographic Information Systems (GIS)** to enable interoperable, FAIR-compliant spatial research:
 
+_SDGs: 9 Industry, Innovation and Infrastructure · 16 Peace, Justice and Strong Institutions (public access to information)_
+
 | Project        | Description                                        | Link                                              |
 | -------------- | -------------------------------------------------- | ------------------------------------------------- |
 | **rdfmapper**  | Declarative Object-RDF Mapper for Python           | [GitHub](https://github.com/LambdaGeo/rdfmapper)  |
@@ -83,6 +89,8 @@ We bridge **Linked Open Data (LOD)** with **Geographic Information Systems (GIS)
 _Roots trace back to **TerraTranslator** (Lima Júnior, 2002; with Gilberto Câmara), a tool for converting geographic data formats. Rovedy A. B. Silva's 2003 master's dissertation (INPE, advised by Antônio Miguel Monteiro) extended it to export to **GeoBR** and **GML 3.0** — early work on ontologies and interoperable semantics for geographic data in Brazil, predating today's widespread use of GML._
 
 ### λ Functional Programming
+
+_SDG: 4 Quality Education_
 
 **[TerraHS](https://github.com/LambdaGeo/terrahs)** (2005–2009) — an early vision of scientific models as verifiable, executable artifacts in Haskell. Now fully **rewritten in pure Haskell**, dropping the original FFI dependency on TerraLib: same geometry, spatial predicates, and generalized map algebra, built from scratch with no system dependencies. Used as teaching material for both **functional programming** and **GIS** courses.
 
