@@ -4,6 +4,8 @@
 #cv_pdf: /assets/pdf/example_pdf.pdf # path to your CV PDF file
 email: sergio.costa@ufma.br # your email address
 scholar_userid: ggu2II0AAAAJ # your Google Scholar ID
+orcid_id: 0000-0002-0232-4549
+lattes_id: 2073311645132958
 # wechat_qr: # filename of your wechat qr-code saved as an image (e.g., wechat-qr.png if saved to assets/img/wechat-qr.png)
 # whatsapp_number: # your WhatsApp number (full phone number in international format. Omit any zeroes, brackets, or dashes when adding the phone number in international format.)
 
