@@ -4,7 +4,7 @@ permalink: /teaching/
 title: teaching
 description: Core Courses (English Summaries).
 nav: true
-nav_order: 6
+nav_order: 9
 calendar: true
 ---
 

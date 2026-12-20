@@ -4,7 +4,7 @@ title: software
 permalink: /software/
 description: Open-source tools and libraries developed by LambdaGeo.
 nav: true
-nav_order: 4
+nav_order: 7
 display_categories: [Libraries, Tools]
 horizontal: false
 ---

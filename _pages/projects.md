@@ -4,7 +4,7 @@ title: projects
 permalink: /projects/
 description: Research projects led by or involving the LambdaGeo group.
 nav: true
-nav_order: 4
+nav_order: 6
 display_categories: [Leadership, Team]
 horizontal: false
 ---
