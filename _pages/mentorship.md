@@ -51,6 +51,8 @@ Advisees on the DisSModel spatial modeling framework, under project PVCET5136-20
 
 #### Completed (2022 – 2023)
 
+Under projects PVCET3125-2022 and PICET3050-2022.
+
 | Project Title                                                               | Student                | Category            | Period      |
 | :-------------------------------------------------------------------------- | :--------------------- | :------------------ | :---------- |
 | Data integration software for Linked Data repositories and spatial modeling | Nerval de Jesus S. Jr. | **PIBITI** (FAPEMA) | 2022 – 2023 |
@@ -62,42 +64,47 @@ Advisees on the DisSModel spatial modeling framework, under project PVCET5136-20
 
 #### Undergraduate Supervision (Annual Breakdown)
 
-| Year      | Completed Theses | Main Research Focus                   |
-| :-------- | :--------------: | :------------------------------------ |
-| **2025**  |        6         | **Generative AI & Digital Health**    |
-| **2024**  |        2         | Linked Data & Vocabularies            |
-| **2023**  |        7         | **Data Engineering & ETL**            |
-| **2022**  |        2         | Social Apps & Expert Systems          |
-| **2021**  |        0         | _Pandemic transition_                 |
-| **2020**  |        3         | Indoor Location Services (LBS)        |
-| **2019**  |        3         | Formal Methods (Coq)                  |
-| **2018**  |        2         | Mapping Architectures                 |
-| **2017**  |        4         | Linked Data Foundations               |
-| **2016**  |        4         | Indoor Positioning & GIS              |
-| **2015**  |        1         | Open Data Exploratory Study           |
-| **Total** |      **34**      | **13 Years of Continuous Mentorship** |
+Completed senior theses and scientific articles, by defense year, from the UFMA academic records (SIGAA). Works defended by more than one student count once.
+
+| Year      | Completed works | Students | Main research focus                          |
+| :-------- | :-------------: | :------: | :------------------------------------------- |
+| **2026**  |        3        |    4     | **Digital Health Interoperability & Computer Vision** |
+| **2025**  |        5        |    5     | **Spatial Modeling, Semantic Web & Digital Health** |
+| **2024**  |        1        |    1     | Linked Data Vocabularies                     |
+| **2023**  |        7        |    10    | **Data Engineering & ETL**                   |
+| **2022**  |        2        |    4     | Social Apps & Expert Systems                 |
+| **2020**  |        1        |    3     | Indoor Location Services (LBS)               |
+| **2019**  |        3        |    3     | Formal Methods (Coq) & Linked Data           |
+| **2018**  |        2        |    3     | Indoor Mapping & Linked Data                 |
+| **2017**  |        3        |    3     | Open Data & Indoor Positioning               |
+| **2015**  |        1        |    1     | Digital Inclusion in Public Schools          |
+| **Total** |     **28**      |  **37**  |                                              |
 
 ---
 
 ### Undergraduate Alumni (Selected Senior Theses)
 
-#### 2025: AI & Digital Health Era
+#### 2025 - 2026: AI & Digital Health Era
 
-- **Hissa Barbara Oliveira & Yuram Almeida Santos** — _CONSULTAI: Intelligent Document Querying via LLM_.
+- **Gabriel Felipe Carvalho Silva** — _Computer Vision System for Detecting the Use of Personal Protective Equipment_ (2026).
+- **Gildson Souza Aguiar** — _Architectural Costs of Evolving Toward Digital Health Interoperability: Evidence from a Pregnancy Monitoring System_ (2026).
+- **Hissa Barbara Oliveira & Yuram Almeida Santos** — _CONSULTAI: Intelligent Document Querying via LLM_ (2026).
 - **Nerval de Jesus Santos Junior** — _Discrete Spatial Modeling: A Python-based framework_.
 - **Carlos Eduardo Ferreira Silva** — _Interoperable API for the Brazilian Health System (SUS)_.
 - **Felipe dos Santos Goiabeira** — _RDFMapper: Declarative Mapping for the Semantic Web_.
 - **Cayo Roberto A. Chmielswki** — _Mobile App for Risk Prediction in Pregnancy Monitoring_.
+- **Daniel Tavares de Souza** — _Dashboard Development for Academic Linked Data Visualization_.
 
 #### 2023 - 2024: Data Engineering & Semantics
 
 - **Andre Moura Lima** — _A Proposal for a Vocabulary for Brazilian Academic Linked Data_.
-- **Daniel Tavares de Souza** — _Dashboard Development for Academic Linked Data Visualization_.
 - **Breno Baptista Nahuz** — _Data Engineering Approach for ETL in Academic Institutions_.
 - **Carlos Daniel dos Santos Silva** — _Land Use and Cover Vocabulary based on the Data Cube Vocabulary_.
 - **Lorena de Jesus V. Santos & Osires Jullyo L. Mourao** — _Gamified App for Solid Waste Treatment Stimulation_.
 - **Guilherme Emanuel A. Barros** — _The Impact of Jeannette Wing’s Article on Brazilian Publications_.
 - **Jeffersson de Carvalho, Vinicius de S. Pinto & Thales Gustavo M. Nunes** — _Despesas em Dia: Mobile Solution for Financial Control_.
+- **Hilton Oliveira Segundo** — _The Legal Bases of Brazil's Data Protection Law (LGPD) and the Role of IT Professionals_.
+- **Joao Gabriel Muniz da Silva** — _Clean Architecture in Web Applications: A Case Study_.
 
 #### 2020 - 2022: Social Tracking & Expert Systems
 
@@ -114,3 +121,4 @@ Advisees on the DisSModel spatial modeling framework, under project PVCET5136-20
 - **Micael Lopes da Silva** — _Opening Public Data at UFMA_.
 - **Walysson Carlos dos Santos Oliveira** — _Virtual Queue Models for University Restaurants_.
 - **Thammyla Maria de Sousa Lima & Thalles Jhonatan dos Anjos Silva** — _Indoor Positioning and Mapping Architectures_.
+- **Luzia Emanuelle Rodrigues Valentim da Silva** — _Access to Computing in Public Schools near UFMA: An Exploratory Study_ (2015).
