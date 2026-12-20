@@ -30,6 +30,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/people/";
           },
+        },{id: "nav-mentorship",
+          title: "mentorship",
+          description: "Over 13 years of fostering technical excellence and supervising undergraduate and graduate research.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/mentorship/";
+          },
         },{id: "nav-presentations",
           title: "presentations",
           description: "",
