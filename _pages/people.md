@@ -23,9 +23,9 @@ nav_order: 3
 <div class="people-section">
   <h2 class="people-heading">Faculty researchers</h2>
   <ul class="people-list">
-    <li><strong><a href="http://lattes.cnpq.br/6162113647472848">Prof. Dr. Denilson da Silva Bezerra</a></strong> <span>Adjunct Professor, Oceanography, UFMA · Ph.D. in Earth System Science (INPE) · Environmental modelling, geotechnologies, climate change</span></li>
+    <li><strong><a href="https://busca-cv-lattes.cnpq.br/curriculo/6162113647472848">Prof. Dr. Denilson da Silva Bezerra</a></strong> <span>Adjunct Professor, Oceanography, UFMA · Ph.D. in Earth System Science (INPE) · Environmental modelling, geotechnologies, climate change</span></li>
     <li><strong><a href="https://integra.ifma.edu.br/p/evaldinolia-gilbertoni-moreira">Prof. Dr. Evaldinolia Gilbertoni Moreira</a></strong> <span>Professor, Federal Institute of Maranhão (IFMA), São Luís Monte Castelo campus · Ph.D. in Applied Computing (INPE) · Spatial dynamic modelling, land use change, linked data</span></li>
-    <li><strong><a href="http://lattes.cnpq.br/1750156814603434">Prof. Dr. José Renato de Oliveira Lima</a></strong> <span>Faculty, Interdisciplinary B.Sc. in Science and Technology, UFMA · Advisor, PPGC&amp;TAmb · Environmental monitoring, renewable energy, heterogeneous catalysis</span></li>
+    <li><strong><a href="https://busca-cv-lattes.cnpq.br/curriculo/1750156814603434">Prof. Dr. José Renato de Oliveira Lima</a></strong> <span>Faculty, Interdisciplinary B.Sc. in Science and Technology, UFMA · Advisor, PPGC&amp;TAmb · Environmental monitoring, renewable energy, heterogeneous catalysis</span></li>
   </ul>
 </div>
 

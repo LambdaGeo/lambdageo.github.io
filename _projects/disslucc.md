@@ -49,7 +49,7 @@ This research contributes directly to several United Nations SDGs:
 
 ## 📘 Key Information
 
-- **Principal Investigator:** [Prof. Sérgio Souza Costa](http://lattes.cnpq.br/2073311645132958)
+- **Principal Investigator:** [Prof. Sérgio Souza Costa](https://busca-cv-lattes.cnpq.br/curriculo/2073311645132958)
 - **Period:** August 2026 – September 2028
 - **Collaborating Researcher:** Prof. Denilson da Silva Bezerra
 - **Open Science:** All results will be published as open-source code and featured in the upcoming book _Geospatial Modeling with Python_.

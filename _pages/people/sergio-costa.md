@@ -14,7 +14,7 @@ nav: false
     <p class="pi-dept">Computer Engineering · Permanent faculty, Graduate Program in Environmental Science and Technology (<a href="https://ppgctamb.ufma.br/">PPGC&amp;TAmb</a>) </p>
     <div class="software-meta">
       <a class="software-chip" href="mailto:sergio.costa@ufma.br"><i class="fa-solid fa-envelope"></i> sergio.costa@ufma.br</a>
-      <a class="software-chip" href="http://lattes.cnpq.br/2073311645132958"><i class="ai ai-lattes"></i> Lattes</a>
+      <a class="software-chip" href="https://busca-cv-lattes.cnpq.br/curriculo/2073311645132958"><i class="ai ai-lattes"></i> Lattes</a>
       <a class="software-chip" href="https://orcid.org/0000-0002-0232-4549"><i class="fa-brands fa-orcid"></i> ORCID</a>
       <a class="software-chip" href="https://scholar.google.com/citations?user=ggu2II0AAAAJ"><i class="ai ai-google-scholar"></i> Google Scholar</a>
       <a class="software-chip" href="https://github.com/profsergiocosta"><i class="fa-brands fa-github"></i> GitHub</a>
@@ -101,7 +101,7 @@ Research profiles, code, talks and writing. Course materials (updated during the
     "alumniOf": { "@type": "ResearchOrganization", "name": "Instituto Nacional de Pesquisas Espaciais (INPE)" },
     "sameAs": [
       "https://lambdageo.ufma.br/people/sergio-costa/",
-      "http://lattes.cnpq.br/2073311645132958",
+      "https://busca-cv-lattes.cnpq.br/curriculo/2073311645132958",
       "https://orcid.org/0000-0002-0232-4549",
       "https://scholar.google.com/citations?user=ggu2II0AAAAJ",
       "https://www.researchgate.net/profile/Sergio-Souza-Costa",
