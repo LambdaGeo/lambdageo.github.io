@@ -9,7 +9,7 @@ kind: "QGIS plugin"
 img: "assets/img/software/qgissparql-cover.png"
 doi: "10.5281/zenodo.23102044"
 joss: "https://joss.theoj.org/papers/6a9a1eff32b69c18a8a6d42e76bd60c8"
-citation: "Costa, S. S., Bezerra, D. S., Santos Junior, N. de J., Sousa, F. M., & Alves, J. M. P. (2026). <em>QGISSPARQL</em> [Computer software]. Federal University of Maranhão (UFMA). INPI Registration BR512026003805-7."
+citation: "Costa, S. S., Santos Junior, N. de J., Sousa, F. M., Alves, J. M. P., & Bezerra, D. S. (2026). <em>QGISSPARQL</em> [Computer software]. Federal University of Maranhão (UFMA). INPI Registration BR512026003805-7."
 ---
 
 ## Overview

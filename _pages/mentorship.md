@@ -24,7 +24,7 @@ Since 2013, I have mentored **more than 40 students** in Computer Engineering. M
   **Funding:** FAPEMA Fellowship.
 
 - **Luís Fernando C. da Silva Correia** (2025) — _Deforestation Expansion in the Maranhão Cerrado: A Spatiotemporal Analysis (2001–2023)._ **Program:** M.Sc. in Environmental Science and Technology (PPGC&TAmb/UFMA).  
-  **Funding:** FAPEMA Fellowship.
+  **Funding:** CAPES Fellowship.
 
 #### Ongoing Master's Research
 
