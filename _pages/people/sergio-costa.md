@@ -37,7 +37,7 @@ nav: false
 
 Sérgio Souza Costa is an Associate Professor at the Federal University of Maranhão (UFMA), where he leads the LambdaGeo research group and is a permanent faculty member of the Graduate Program in Environmental Science and Technology (PPGC&TAmb). His research develops computational methods for understanding environmental change: spatially explicit models of land use and land cover change, deforestation and coastal impacts in the Brazilian Amazon and Cerrado, and the open, reproducible software and data infrastructure these models depend on.
 
-He holds MSc and PhD degrees in Applied Computing from the National Institute for Space Research (INPE), where his doctoral work addressed regional-scale agent-based modelling of land change in Amazonian frontier areas and he contributed to the TerraME/LuccME modelling platforms.
+He holds MSc and PhD degrees in Applied Computing from the National Institute for Space Research (INPE), where his doctoral work addressed regional-scale agent-based modelling of land change in Amazonian frontier areas and he contributed to the TerraME/LuccME modelling platforms. In 2006–2007 he was a visiting researcher at Universitat Jaume I (Castellón, Spain), working on geospatial web services with the OGC Web Processing Service (WPS) standard.
 
 ## Research interests
 
