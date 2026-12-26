@@ -258,6 +258,11 @@ ninja.data = [{
           description: "A microservices architecture for maternal health decision support using LLMs and RAG.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/integrai/";
+            },},{id: "software-cotidia",
+          title: 'Cotidia',
+          description: "A personal study journal and habit tracker, with an optional social side. Free software under the AGPL-3.0.",
+          section: "Software",handler: () => {
+              window.location.href = "/software/cotidia/";
             },},{id: "software-disscube",
           title: 'DisSCube',
           description: "Declarative spatial data cubes — describe sources, grid and derived variables in TOML and get a cataloged, reproducible cube.",
